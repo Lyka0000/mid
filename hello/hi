@@ -1,0 +1,26 @@
+composer create-project laravel/laravel midterm
+cd  midterm code .
+php artisan server to run project
+npm install 
+npm run dev
+create layouts folder inside resources folder..
+in layouts folder make app.blade.php file
+
+Make migrations:
+create migrations -- ex.php artisan make:migration create_products_table --create=products
+
+in database/migrations/xxxx_create_categories_table.php
+
+php artisan migrate
+
+Make models:
+php artisan make:model Category and product
+
+Make controllers and Routes
+php artisan make:controller ProductController --resource
+php artisan make:controller CategoryController --resource
+
+go to routes...
+
+in resources/views/products/index.blade.php
+resources/views/products/create.blade.php
